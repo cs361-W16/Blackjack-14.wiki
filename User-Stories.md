@@ -13,3 +13,7 @@
 (card)As a player I want to be able to create an initial bet to add even more risk and engagement.
 (conversation)The player should have to anti up like in real black jack.
 (confirmation)2 dollars will be added from the players money to the pot before the cards are dealt.
+
+(card) As a player I want to decide if the Aces are counted as 1 or 11 so that I have a greater chance to win.
+(conversation) The player would be able to choose the value of Aces when they show up and the results can be different with different choice.
+(confirmation) There will be a drop down list or a button for player to decide the value of Aces.
