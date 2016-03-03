@@ -12,4 +12,4 @@
 
 (card)As a player I want to be able to create an initial bet to add even more risk and engagement.
 (conversation)The player should have to anti up like in real black jack.
-(confirmation)2 dollars will be added from the players money to the pot.
+(confirmation)2 dollars will be added from the players money to the pot before the cards are dealt.
