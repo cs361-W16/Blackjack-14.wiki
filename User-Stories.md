@@ -18,9 +18,18 @@
 **(conversation)** A new card should be dealt to the players chosen hand after clicking a double down button and the bet for that hand is doubled.  
 **(confirmation)** The screen will show a button designated for double down that is associated with a given hand that results with the hand being dealt an additional card and the bet for that hand is doubled.
 
-**(card)** As a player I want the dealer to follow "dealer rules" so that the game is fair and playable.  
+/* **(card)** As a player I want the dealer to follow "dealer rules" so that the game is fair and playable.  
 **(conversation)** The dealer begins to play after the player has finished their turn. The dealer will score Aces as 11 unless doing so causes them to bust. The dealer will hit when their hand is worth less than 17. The dealer will stay when their hand is worth more than 17.  
-**(confirmation)** The dealer will only be able to hit and stay with certain conditions and should appear to the player to be following the rules of blackjack.
+**(confirmation)** The dealer will only be able to hit and stay with certain conditions and should appear to the player to be following the rules of blackjack.*/
+
+**(card)** As a player I want the dealer to start playing the game after the player finishes so that there is an order
+ in this game.
+**(conversation)** After the player hits stay button the dealer starts playing. 
+**(confirmation)** The dealer will show his card and the sum after the player hit stay button and the player will not be able to act.
+
+**(card)** As a player I want the dealer to get the value in a designated way so that the player and the dealer can compete with each other.  
+**(conversation)** The dealer hit when their hand is worth less than 17, and stay when their hand is worth more than 17.  
+**(confirmation)** The dealer gets his/her score according to this rule.
 
 **(card)** As a player I want to be able to create an initial bet to add even more risk and engagement when I’m dealt a new hand.  
 **(conversation)** The player should have to ante up like in real blackjack.  
