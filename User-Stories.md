@@ -2,11 +2,11 @@
 **(conversation)** Cards should be dealt to the player and the dealer upon clicking a deal button. Both of the players cards should be face up but only the top dealer card should be face up. 
 **(confirmation)** The screen will show a button designated for dealing cards that results with both the dealer and player having been dealt a new hand of cards. Both of the players cards can be seen face up but only the top card of the dealer's hand should be face up.
 
-**(card)** As a player I want to be able to choose to hit on one of my hands
+**(card)** As a player I want to be able to choose to hit on one of my hands.
 **(conversation)** A new card should be dealt to the players chosen hand after clicking a hit button.  
 **(confirmation)** The screen will show a button designated for hit that is associated with a given hand which results in the hand being dealt an additional card.
 
-**(card)** As a player I want to be able to choose to stay on one of my hands
+**(card)** As a player I want to be able to choose to stay on one of my hands.
 **(conversation)** A hand should be put into a state that signifies the stay option after clicking a stay button.  
 **(confirmation)** The screen will show a button designated for stay that is associated with a given hand which results in hand losing all associated options until a result of the active turn can be determined.
 
@@ -14,7 +14,7 @@
 **(conversation)** A hand that consists of two of the same cards will split into two separate hands after clicking a split button then each hand will be dealt a new card.
 **(confirmation)** The screen will show a button designated for stay that is associated with a given hand that results with the hand being split into two separate hands, each consisting of a card from the original, then each hand is dealt a new card.
 
-**(card)** As a player I want to be able to choose to double down on one of my hands
+**(card)** As a player I want to be able to choose to double down on one of my hands.
 **(conversation)** A new card should be dealt to the players chosen hand after clicking a double down button and the bet for that hand is doubled.  
 **(confirmation)** The screen will show a button designated for double down that is associated with a given hand that results with the hand being dealt an additional card and the bet for that hand is doubled.
 
