@@ -6,17 +6,17 @@
 **(conversation)** A new card should be dealt to the players chosen hand after clicking a hit button.  
 **(confirmation)** The screen will show a button designated for hit that is associated with a given hand which results in the hand being dealt an additional card.
 
-(card) As a player I want to be able to choose to stay on one of my hands
-(conversation) A hand should be put into a state that signifies the stay option after clicking a stay button.  
-(confirmation) The screen will show a button designated for stay that is associated with a given hand which results in hand losing all associated options until a result of the active turn can be determined.
+**(card)** As a player I want to be able to choose to stay on one of my hands
+**(conversation)** A hand should be put into a state that signifies the stay option after clicking a stay button.  
+**(confirmation)** The screen will show a button designated for stay that is associated with a given hand which results in hand losing all associated options until a result of the active turn can be determined.
 
 **(card)** As a player I want to be able to choose to split on one of my hands.
 **(conversation)** A hand that consists of two of the same cards will split into two separate hands after clicking a split button then each hand will be dealt a new card.
 **(confirmation)** The screen will show a button designated for stay that is associated with a given hand that results with the hand being split into two separate hands, each consisting of a card from the original, then each hand is dealt a new card.
 
-(card) As a player I want to be able to choose to double down on one of my hands
-(conversation) A new card should be dealt to the players chosen hand after clicking a double down button and the bet for that hand is doubled.  
-(confirmation) The screen will show a button designated for double down that is associated with a given hand that results with the hand being dealt an additional card and the bet for that hand is doubled.
+**(card)** As a player I want to be able to choose to double down on one of my hands
+**(conversation)** A new card should be dealt to the players chosen hand after clicking a double down button and the bet for that hand is doubled.  
+**(confirmation)** The screen will show a button designated for double down that is associated with a given hand that results with the hand being dealt an additional card and the bet for that hand is doubled.
 
 **(card)** As a player I want the dealer to follow "dealer rules" so that the game is fair and playable.  
 **(conversation)** The dealer begins to play after the player has finished their turn. The dealer will score Aces as 11 unless doing so causes them to bust. The dealer will hit when their hand is worth less than 17. The dealer will stay when their hand is worth more than 17.
